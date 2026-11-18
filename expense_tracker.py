@@ -38,9 +38,21 @@ def main():
             show_total()
         elif choice == "4":
             print("Au revoir !")
-            break
+        elif choice == "5":
+             show_average()
+             break
         else:
             print("Choix invalide.")
 
 if __name__ == "__main__":
     main()
+
+
+
+def show_average():
+    if not expenses:
+        print("No expenses recorded.")
+        return
+total = sum(item["amount"] for item in expenses)
+average = total / len(expenses)
+print(f"Average expense: {average:.2f}")
