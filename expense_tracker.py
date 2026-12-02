@@ -59,6 +59,7 @@ def show_average():
     print(f"Average expense: {average:.2f}")
 
 
+
 def main():
     while True:
         print("\n===== EXPENSE TRACKER =====")
